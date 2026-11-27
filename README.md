@@ -15,6 +15,15 @@ If Configuration 1 does not work with your Cisco phone, try Configuration 2.
 
 **Only one XML configuration is required per phone. Do not use both configurations on the same phone.**
 
+## Configuration Photos
+
+| Configuration 1 (Recommended) | Configuration 2 (Alternative) |
+| :---: | :---: |
+| <img src="IMG_6705.jpeg" width="350"> | <img src="IMG_3311.jpg" width="350"> |
+| Primary configuration showing the phone's home screen. | Alternative configuration showing the phone's applications menu during registration. |
+
+The photos are provided as visual examples. The appearance may vary depending on your Cisco phone model and installed firmware.
+
 ## Requirements
 
 - Cisco IP phone running compatible Enterprise SIP firmware.
@@ -44,7 +53,7 @@ MAC Address: `00:11:22:AA:BB:CC`
 
 Filename: `SEP001122AABBCC.cnf.xml`
 
-Make sure to remove the -1 or -2 suffix from the selected XML filename.
+Make sure to remove the `-1` or `-2` suffix from the selected XML filename.
 
 ## Step 3 - Edit the XML Configuration
 
@@ -57,7 +66,7 @@ Open the XML file using a text editor and replace the following placeholders:
 | SIP_PASSWORD | Your SIP extension password |
 | TIMEZONE | Your preferred Cisco-supported time zone |
 
-Change the phoneLabel value to match your Cisco phone model if necessary.
+Change the `phoneLabel` value to match your Cisco phone model if necessary.
 
 ### Time Zone Examples
 
