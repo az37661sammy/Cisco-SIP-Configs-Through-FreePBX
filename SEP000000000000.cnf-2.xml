@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<device>
+  <deviceProtocol>SIP</deviceProtocol>
+  <devicePool>
+    <dateTimeSetting>
+      <dateTemplate>M/D/YA</dateTemplate>
+      <timeZone>TIMEZONE</timeZone>
+      <ntps><ntp><name>pool.ntp.org</name><ntpMode>Unicast</ntpMode></ntp></ntps>
+    </dateTimeSetting>
+    <callManagerGroup><members><member priority="0"><callManager>
+      <ports><sipPort>5060</sipPort><securedSipPort>5061</securedSipPort></ports>
+      <processNodeName>PBX_SERVER</processNodeName>
+    </callManager></member></members></callManagerGroup>
+  </devicePool>
+  <sipProfile>
+    <sipProxies><registerWithProxy>true</registerWithProxy></sipProxies>
+    <sipStack><timerRegisterExpires>3600</timerRegisterExpires><timerRegisterDelta>5</timerRegisterDelta></sipStack>
+    <preferredCodec>g711ulaw</preferredCodec>
+    <dtmfOutofBand>avt</dtmfOutofBand>
+    <natEnabled>false</natEnabled>
+    <phoneLabel>Cisco 8861</phoneLabel>
+    <sipLines>
+      <line button="1" lineIndex="1">
+        <featureID>9</featureID>
+        <featureLabel>EXTENSION</featureLabel>
+        <proxy>USECALLMANAGER</proxy>
+        <port>5060</port>
+        <name>EXTENSION</name>
+        <displayName>EXTENSION</displayName>
+        <authName>EXTENSION</authName>
+        <authPassword>SIP_PASSWORD</authPassword>
+        <contact>EXTENSION</contact>
+        <messageWaitingLampPolicy>3</messageWaitingLampPolicy>
+        <messagesNumber>*97</messagesNumber>
+      </line>
+    </sipLines>
+    <voipControlPort>5060</voipControlPort>
+    <startMediaPort>16384</startMediaPort>
+    <stopMediaPort>32766</stopMediaPort>
+    <dialTemplate>dialplan.xml</dialTemplate>
+  </sipProfile>
+  <deviceSecurityMode>1</deviceSecurityMode>
+  <transportLayerProtocol>2</transportLayerProtocol>
+  <sshAccess>1</sshAccess>
+</device>
